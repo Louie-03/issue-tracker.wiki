@@ -6,8 +6,15 @@
 <h1>💡 요구사항 분석</h1>
 <ul>
   <li><a href="https://github.com/uBeom/issue-tracker/wiki/요구사항 분석">요구사항 분석</a></li>
+
 </ul>
+
+# 🛠 API 명세서
+- [API 명세서](https://www.notion.so/API-b7283ab35e1244ecb383585137255850)
 <h1>✏️ Git Conventgion</h1>
 <ul>
   <li><a href="https://github.com/uBeom/issue-tracker/wiki/Git-Convention">Git Convention</a></li>
 </ul>
+
+
+
