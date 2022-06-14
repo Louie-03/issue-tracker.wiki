@@ -16,5 +16,5 @@
   <li><a href="https://github.com/uBeom/issue-tracker/wiki/Git-Convention">Git Convention</a></li>
 </ul>
 
-
-
+# 📆 BE 일정
+- [뤼1세 일정관리](https://petal-fowl-d1d.notion.site/39cfb26ee2f8401b90c13dc597a0741c?v=e85bc289e75548ba96c92c6de607a28d)
